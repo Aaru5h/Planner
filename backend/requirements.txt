@@ -1,2 +1,8 @@
-langChain,
-langGraph, 
+fastapi
+uvicorn
+pydantic
+langchain-core
+langchain-groq
+langgraph
+motor
+python-dotenv
